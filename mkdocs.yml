@@ -5,6 +5,8 @@ repo_url: https://github.com/fancysnake/acervus
 edit_uri: edit/main/docs/
 docs_dir: docs
 strict: true
+validation:
+  anchors: warn
 theme:
   name: material
   icon:

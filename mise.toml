@@ -17,7 +17,7 @@ PACKAGE = "acervus"
 SRC_PATHS = "src"
 TEST_PATHS = "tests"
 SCRIPT_PATHS = ""
-TOML_PATHS = ".taplo.toml pyproject.toml mise.toml tingle.toml"
+TOML_PATHS = ".taplo.toml pyproject.toml mise.toml tingle.toml exemplar.toml"
 TEST_ENV_FILE = ".env.test"
 
 [task_config]
